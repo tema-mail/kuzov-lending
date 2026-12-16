@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сайт для кузовного сервиса – лендинг под рекламу и сайт под поиск и нейросети</title>
+<meta name="description" content="Сайты для кузовного ремонта от совладельца автосервиса: лендинг под Яндекс Директ и Яндекс Бизнес за 14 900 ₽ и многостраничный сайт под SEO и нейросети. До 25 декабря сайт за 50 000 ₽ вместо 100 000 ₽ и Яндекс Бизнес в подарок.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:title" content="Сайт для кузовного сервиса, который приносит заявки">
+<meta property="og:description" content="Лендинг под рекламу – 14 900 ₽. Сайт под поиск и нейросети – 50 000 ₽ вместо 100 000 ₽ до 25 декабря.">
+<meta property="og:image" content="img/hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap&subset=cyrillic" rel="stylesheet">
+<script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light')})();</script>
+<style>
+:root{
+  --bg:#eceef2;--card:#fff;--ink:#1e1e1e;--mute:rgba(40,40,40,.62);--line:rgba(40,40,40,.12);
+  --or:#fc8535;--or-soft:#fff2e9;--dark:#2a2c30;--ok:#2f7d4f;
+  --r:16px;--w:1340px;
+}
+html[data-theme=dark]{color-scheme:dark;
+  --bg:#121315;--card:#1d1f23;--ink:#f1f1ef;--mute:rgba(235,235,232,.62);--line:rgba(255,255,255,.1);
+  --or-soft:#3a2a1e;--dark:#25272c;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.55 'Inter',Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 20px}
+@media(min-width:900px){.wrap{padding:0 50px}}
+h1,h2,h3{font-weight:400;letter-spacing:-.03em;line-height:1.08}
+h2{font-size:clamp(30px,4.2vw,49px);max-width:940px;text-wrap:balance}
+h3{font-size:clamp(21px,2vw,26px);letter-spacing:-.02em;line-height:1.2}
+.tag{display:inline-block;padding:6px 16px;border:1px solid var(--line);border-radius:30px;font-size:14px;color:var(--mute);margin-bottom:18px}
+.lead{color:var(--mute);font-size:clamp(16px,1.5vw,18px);max-width:780px;margin-top:16px}
+.section{padding-top:clamp(70px,9vw,110px)}
+.head{margin-bottom:32px}
+.card{background:var(--card);border-radius:var(--r);padding:clamp(22px,2.6vw,34px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--or);color:#fff;border:0;border-radius:8px;padding:19px 28px;font:500 15px/1 'Inter',sans-serif;text-decoration:none;cursor:pointer;transition:transform .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(252,133,53,.35)}
+.btn.ghost{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3)}
+.btn.white{background:#fff;color:#282828}
+.btn.line{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.num{color:var(--or);font-size:clamp(34px,4vw,52px);letter-spacing:-.04em;line-height:1;font-weight:400}
+.mute{color:var(--mute)}
+small,.note{font-size:13px;color:var(--mute)}
+.note{margin-top:16px;max-width:900px}
+.vyvod{margin-top:12px;background:var(--or-soft);border-radius:var(--r);padding:22px 26px;font-size:17px}
+
+/* шапка */
+.top{position:fixed;left:0;right:0;top:14px;z-index:50;transition:transform .35s}
+.top.hide{transform:translateY(-110px)}
+.top .bar{max-width:var(--w);margin:0 auto;height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 20px;
+  background:rgba(30,30,30,.6);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.12);border-radius:10px;width:calc(100% - 28px)}
+.top .logo{display:flex;align-items:baseline;gap:10px;color:#fff;text-decoration:none;font-size:13px;white-space:nowrap}
+.top .logo b{font-weight:500;font-size:16px;letter-spacing:-.02em}
+.top .logo b i{font-style:normal;color:var(--or)}
+.top .logo span{opacity:.55}
+.nav{display:none;gap:22px}
+.nav a{color:rgba(255,255,255,.75);text-decoration:none;font-size:14px;transition:color .3s}
+.nav a:hover{color:var(--or)}
+@media(min-width:1080px){.nav{display:flex}}
+.top .r{display:flex;align-items:center;gap:10px}
+.top .btn{padding:13px 18px;font-size:14px}
+.tema{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;cursor:pointer;font-size:17px;flex-shrink:0}
+@media(max-width:600px){.top .btn{display:none}.top .logo span{display:none}}
+
+/* первый экран */
+.hero{position:relative;overflow:hidden;color:#fff;background:#0d0d0d}
+.hero .bg{position:absolute;inset:0}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:60% 45%}
+.hero .bg:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 22% 45%,rgba(0,0,0,.88) 0%,rgba(0,0,0,.4) 62%,rgba(0,0,0,.25) 100%),linear-gradient(0deg,rgba(0,0,0,.72),transparent 45%)}
+.hero .wrap{position:relative;padding-top:150px;padding-bottom:28px}
+.hero .kick{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:18px}
+.hero h1{font-size:clamp(36px,5.6vw,72px);max-width:900px;text-wrap:balance}
+.hero h1 b{font-weight:400;color:var(--or)}
+.hero p.sub{font-size:clamp(16px,1.5vw,19px);color:rgba(255,255,255,.8);max-width:660px;margin:22px 0 30px}
+.feat{display:grid;grid-template-columns:1fr;gap:12px;margin-top:56px}
+@media(min-width:800px){.feat{grid-template-columns:repeat(3,1fr)}}
+.feat a{display:block;text-decoration:none;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:22px 24px;backdrop-filter:blur(4px);transition:border-color .3s}
+.feat a:hover{border-color:rgba(252,133,53,.6)}
+.feat i{display:block;width:6px;height:6px;border-radius:50%;background:var(--or);margin-bottom:34px}
+.feat b{display:block;font-weight:400;font-size:clamp(22px,2.2vw,28px);letter-spacing:-.03em}
+.feat b s{opacity:.5;font-size:.7em;margin-left:6px}
+.feat span{font-size:14px;color:rgba(255,255,255,.62)}
+.feat .hot{border-color:rgba(252,133,53,.55);background:rgba(252,133,53,.12)}
+
+/* кто делает */
+.who{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:1000px){.who{grid-template-columns:1.35fr 1fr}}
+.me{background:var(--dark);color:#fff;display:grid;grid-template-columns:1fr;overflow:hidden;padding:0}
+@media(min-width:700px){.me{grid-template-columns:1.2fr .8fr}}
+.me .t{padding:clamp(24px,3vw,40px)}
+.me .k{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--or);margin-bottom:14px}
+.me h3{font-size:clamp(26px,2.6vw,34px);color:#fff}
+.me p{color:rgba(255,255,255,.75);margin-top:14px}
+.me ul{list-style:none;display:grid;gap:10px;margin-top:22px}
+.me li{padding-left:22px;position:relative;color:rgba(255,255,255,.82)}
+.me li:before{content:"";position:absolute;left:0;top:.62em;width:10px;height:2px;background:var(--or)}
+.me li b{font-weight:500;color:#fff}
+.me .ph{position:relative;min-height:340px;background:radial-gradient(circle at 50% 70%,rgba(252,133,53,.35),transparent 65%)}
+.me .ph img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:100%;max-height:520px;width:auto;object-fit:contain}
+.side{display:grid;gap:12px}
+.side .big3{display:grid;grid-template-columns:1fr 1fr;gap:20px 16px;margin-top:6px}
+.side .big3 small{display:block;margin-top:6px}
+.tf{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}
+.tf .av{width:92px;height:92px;border-radius:50%;overflow:hidden;background:#2a2c30}
+.tf .av img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.tf .lg{height:34px;width:auto;margin-bottom:10px;background:#1e1e1e;border-radius:6px;padding:5px 8px;box-sizing:content-box}
+.tf p{color:var(--mute);font-size:15px;margin-top:6px}
+
+/* админки */
+.adm{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:1000px){.adm{grid-template-columns:1fr 1fr}}
+.adm .card h3{margin-bottom:6px}
+.adm .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 0}
+.adm .nums .num{font-size:clamp(28px,3vw,40px)}
+.adm .nums small{display:block;margin-top:6px}
+.shot{border-radius:12px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in;background:#fff}
+.shot img{width:100%}
+.cap{font-size:13px;color:var(--mute);margin-top:10px}
+
+/* тарифы */
+.tar{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:1000px){.tar{grid-template-columns:1fr 1.15fr}}
+.tar .card{display:flex;flex-direction:column}
+.tar .k{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--or);margin-bottom:14px}
+.tar .price{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:16px 0 6px}
+.tar .price .num{font-size:clamp(46px,5.4vw,70px)}
+.tar .price s{font-size:22px;color:var(--mute)}
+.tar p.d{color:var(--mute);margin-top:10px}
+.tar ul{list-style:none;display:grid;gap:10px;margin:22px 0 26px}
+.tar li{padding-left:30px;position:relative}
+.tar li:before{content:"✓";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:var(--or-soft);color:var(--or);font-size:12px;display:flex;align-items:center;justify-content:center}
+.tar .fit{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
+.tar .fit b{color:var(--ink);font-weight:500}
+.tar .card .btn{margin-top:20px;align-self:flex-start}
+.tar .big{background:var(--dark);color:#fff;position:relative}
+.tar .big p.d,.tar .big .fit{color:rgba(255,255,255,.72)}
+.tar .big .fit{border-top-color:rgba(255,255,255,.14)}
+.tar .big .fit b{color:#fff}
+.tar .big .price s{color:rgba(255,255,255,.5)}
+.tar .big li:before{background:rgba(252,133,53,.18)}
+.badge{display:inline-block;background:var(--or-soft);color:var(--or);border-radius:30px;padding:6px 14px;font-size:13px;font-weight:500}
+.tar .big .badge{background:var(--or);color:#fff;align-self:flex-start;margin-bottom:16px}
+.akc{margin-top:6px;background:rgba(252,133,53,.12);border:1px solid rgba(252,133,53,.45);border-radius:12px;padding:18px 20px}
+.akc b{font-weight:500;color:#fff}
+.akc p{color:rgba(255,255,255,.82);font-size:15px;margin-top:6px}
+.akc .gift{display:flex;gap:12px;align-items:flex-start;margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.12)}
+.akc .gift i{font-style:normal;font-size:22px;line-height:1}
+.timer{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap;align-items:center}
+.timer div{background:rgba(255,255,255,.08);border-radius:8px;padding:8px 10px;min-width:58px;text-align:center}
+.timer b{display:block;font-size:22px;font-weight:500;font-variant-numeric:tabular-nums;color:#fff;letter-spacing:-.02em}
+.timer span{font-size:11px;color:rgba(255,255,255,.6)}
+.timer .lbl{background:none;padding:0;min-width:0;font-size:13px;color:rgba(255,255,255,.7);text-align:left}
+
+/* каналы */
+.ch{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:800px){.ch{grid-template-columns:1fr 1fr}}
+@media(min-width:1200px){.ch{grid-template-columns:repeat(4,1fr)}}
+.ch .card{display:flex;flex-direction:column}
+.ch .n{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--or);margin-bottom:24px}
+.ch p{color:var(--mute);font-size:15px;margin-top:10px}
+.ch .w{margin-top:auto;padding-top:18px;display:flex;gap:6px;flex-wrap:wrap}
+.ch .w span{font-size:13px;border-radius:30px;padding:5px 12px;background:var(--bg)}
+.ch .w span.on{background:var(--or-soft);color:var(--or);font-weight:500}
+
+/* нейросети */
+.aeo{display:grid;gap:12px;grid-template-columns:1fr;margin-bottom:12px}
+@media(min-width:900px){.aeo{grid-template-columns:1fr 1fr 1fr}}
+.aeo p{color:var(--mute);font-size:15px;margin-top:8px}
+.aeo .dark{background:var(--dark);color:#fff}
+.aeo .dark p{color:rgba(255,255,255,.72)}
+.ai{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:1000px){.ai{grid-template-columns:1fr 1fr}}
+@media(min-width:1300px){.ai{grid-template-columns:repeat(3,1fr)}}
+.ai .card h3{margin-top:10px}
+.ai .who2{font-size:14px;color:var(--mute);margin-top:4px}
+.ai .top1{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:14px 0 4px}
+.ai .top1 .num{font-size:clamp(44px,5vw,60px)}
+.bars{display:grid;gap:10px;margin-top:22px}
+.bars .cap2{font-size:13px;color:var(--mute);margin-bottom:2px}
+.bars .row{display:grid;grid-template-columns:110px 1fr 52px;align-items:center;gap:12px;font-size:14px}
+.bars .row span:first-child{color:var(--mute)}
+.bars .row.we span:first-child{color:var(--ink);font-weight:500}
+.bars .row b{font-weight:500;text-align:right;font-variant-numeric:tabular-nums}
+.bars .track{border-left:1px solid var(--line);height:16px}
+.bars .bar{height:100%;border-radius:0 4px 4px 0;background:#8a909c;min-width:2px}
+html[data-theme=dark] .bars .bar{background:#6a707b}
+.bars .row.we .bar,html[data-theme=dark] .bars .row.we .bar{background:var(--or)}
+.ns{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.ns span{background:var(--bg);border-radius:6px;padding:8px 12px;font-size:14px}
+.ns b{font-weight:500}
+@media(max-width:600px){.bars .row{grid-template-columns:96px 1fr 48px;gap:8px;font-size:13px}}
+
+/* что на сайте */
+.map{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:900px){.map{grid-template-columns:1fr 1fr}}
+@media(min-width:1200px){.map{grid-template-columns:repeat(3,1fr)}}
+.map .card p{color:var(--mute);font-size:15px;margin-top:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips span{background:var(--bg);border-radius:6px;padding:9px 14px;font-size:14px}
+.chips code{font:500 13px/1.4 ui-monospace,Menlo,monospace;color:var(--or)}
+.duo{display:grid;gap:12px;grid-template-columns:1fr;margin-top:12px}
+@media(min-width:900px){.duo{grid-template-columns:1fr 1fr}}
+.duo .shot{background:#111}
+
+/* сравнение */
+.tw{overflow-x:auto;border-radius:var(--r);background:var(--card)}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:600px}
+th,td{text-align:left;padding:15px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:500;font-size:13px;color:var(--mute)}
+th:not(:first-child),td:not(:first-child){text-align:center;width:22%}
+tr:last-child td{border-bottom:0}
+td.y{color:var(--or);font-weight:600}
+td.no{color:var(--mute)}
+tr.sum td{font-weight:500}
+
+/* шаги */
+.wide{border-radius:var(--r);overflow:hidden;height:clamp(220px,32vw,420px);margin-bottom:12px;background:#111}
+.wide img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.cikl{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:900px){.cikl{grid-template-columns:repeat(4,1fr)}}
+.cikl .st{width:34px;height:34px;border-radius:50%;background:var(--or-soft);color:var(--or);display:flex;align-items:center;justify-content:center;font-weight:500;margin-bottom:18px}
+.cikl p{color:var(--mute);font-size:15px;margin-top:8px}
+
+/* вопросы */
+.faq{display:grid;gap:10px}
+.faq details{background:var(--card);border-radius:12px;padding:20px 24px}
+.faq summary{cursor:pointer;font-size:18px;letter-spacing:-.01em;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";color:var(--or);font-size:22px;line-height:1}
+.faq details[open] summary:after{content:"–"}
+.faq p{color:var(--mute);margin-top:12px;max-width:900px}
+
+/* призыв */
+.cta{margin-top:12px;background:var(--or);color:#fff;border-radius:var(--r);padding:clamp(26px,3vw,42px);display:grid;gap:24px;grid-template-columns:1fr}
+@media(min-width:1000px){.cta{grid-template-columns:1.2fr 1fr;align-items:center}}
+.cta h2{color:#fff}
+.cta p{margin-top:12px;color:rgba(255,255,255,.9)}
+.cta ol{list-style:none;counter-reset:s;display:grid;gap:10px}
+.cta li{counter-increment:s;padding-left:38px;position:relative;font-size:16px}
+.cta li:before{content:counter(s);position:absolute;left:0;top:-1px;width:26px;height:26px;border-radius:50%;background:#fff;color:var(--or);font-size:13px;font-weight:600;display:flex;align-items:center;justify-content:center}
+.cta .btns{margin-top:22px}
+.cta .btn.ghost{border-color:rgba(255,255,255,.55)}
+footer{margin:12px auto 30px}
+footer .card{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center;font-size:13px;color:var(--mute)}
+footer a{color:var(--mute)}
+
+/* липкая панель на телефоне */
+.mob{position:fixed;left:10px;right:10px;bottom:10px;z-index:60;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;background:rgba(30,30,30,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:12px;padding:8px}
+.mob a{display:flex;align-items:center;justify-content:center;border-radius:8px;padding:13px 6px;color:#fff;text-decoration:none;font-size:14px;font-weight:500}
+.mob a.m{background:var(--or)}
+.mob a:not(.m){background:rgba(255,255,255,.1)}
+@media(min-width:800px){.mob{display:none}}
+@media(max-width:799px){body{padding-bottom:76px}}
+
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;max-width:96vw;border-radius:8px}
+#lb button{position:absolute;top:12px;right:18px;font-size:34px;background:none;border:0;color:#fff;cursor:pointer}
+@media(max-width:600px){.hero .wrap{padding-top:120px}}
+</style>
+</head>
+<body>
+
+<header class="top" id="top"><div class="bar">
+  <a class="logo" href="#"><b>deford<i>.</i></b><span>Артём Галимов · сайты для кузовных сервисов</span></a>
+  <nav class="nav">
+    <a href="#kto">Кто делает</a><a href="#cifry">Цифры</a><a href="#ceny">Цены</a><a href="#ii">Нейросети</a><a href="#sayt">Что на сайте</a><a href="#voprosy">Вопросы</a>
+  </nav>
+  <div class="r">
+    <a class="btn" href="https://t.me/Artem1Galimov">Написать</a>
+    <button class="tema" id="tema" aria-label="Сменить тему">◐</button>
+  </div>
+</div></header>
+
+<section class="hero">
+  <div class="bg"><picture><source media="(max-width:700px)" srcset="img/hero-m.webp"><img src="img/hero.webp" alt="Мастер кузовного цеха полирует крыло автомобиля"></picture></div>
+  <div class="wrap">
+    <div class="kick">Сайты для кузовного ремонта</div>
+    <h1>Сайт для кузовного сервиса, <b>который приносит заявки</b></h1>
+    <p class="sub">Я совладелец автосервиса и делаю сайты так же, как для своего бизнеса. Два наших сайта приносят 150–200 заявок в месяц, а в ответах нейросетей мы первые в городе.</p>
+    <div class="btns">
+      <a class="btn" href="#ceny">Выбрать вариант ›</a>
+      <a class="btn ghost" href="https://t.me/Artem1Galimov">Обсудить в Telegram</a>
+    </div>
+    <div class="feat">
+      <a href="#landing"><i></i><b>Лендинг – 14 900 ₽</b><span>под Яндекс Директ и карточку в Яндекс Бизнесе</span></a>
+      <a href="#sayt-cena" class="hot"><i></i><b>Сайт – 50 000 ₽<s>100 000</s></b><span>до 25 декабря при оплате сразу – под поиск и нейросети</span></a>
+      <a href="#sayt-cena"><i></i><b>Яндекс Бизнес в подарок</b><span>настроим карточку – и звонки с карт пойдут в сервис</span></a>
+    </div>
+  </div>
+</section>
+
+<main>
+<section class="section" id="kto"><div class="wrap">
+  <div class="head"><span class="tag">кто делает</span><h2>Сайты, которые сначала проверены на своём автосервисе</h2></div>
+  <div class="who">
+    <div class="card me">
+      <div class="t">
+        <div class="k">Артём Галимов</div>
+        <h3>Совладелец автосервиса в Новосибирске</h3>
+        <p>Я не агентство, которое знает автосервис по брифу. Я сам каждый день смотрю, сколько пришло заявок, сколько стоил звонок и почему клиент выбрал нас, а не соседа.</p>
+        <ul>
+          <li><b>2 сайта своего сервиса:</b> TEYES Sibir ведём больше года, EV Service запустили 2 месяца назад</li>
+          <li><b>150–200 заявок каждый месяц</b> – формы, звонки и мессенджеры с сайтов</li>
+          <li><b>Первые в городе в ответах нейросетей</b> – Алиса, ChatGPT, Perplexity называют нас чаще всех</li>
+        </ul>
+      </div>
+      <div class="ph"><img src="img/artem.webp" alt="Артём Галимов" loading="lazy"></div>
+    </div>
+    <div class="side">
+      <div class="card">
+        <div class="big3">
+          <div><div class="num">150–200</div><small>заявок в месяц с двух наших сайтов</small></div>
+          <div><div class="num">1-е</div><small>место в городе в ответах нейросетей</small></div>
+          <div><div class="num">2 344</div><small>целевых действия на сайте TEYES Sibir за год</small></div>
+          <div><div class="num">16,5%</div><small>визитов на сайте EV Service заканчиваются обращением</small></div>
+        </div>
+      </div>
+      <div class="card tf">
+        <div class="av"><img src="img/denis.webp" alt="Денис Коротаев" loading="lazy"></div>
+        <div>
+          <img class="lg" src="img/tf-logo.webp" alt="Target Factory">
+          <h3 style="font-size:20px">Партнёр Дениса Коротаева и его компании Target Factory</h3>
+          <p>Работаем вместе: сайт превращает людей в заявки, а когда сервису нужна реклама – подключаем команду Target Factory.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="section" id="cifry"><div class="wrap">
+  <div class="head"><span class="tag">цифры из наших админок</span><h2>Не обещания, а скриншоты из кабинетов наших сайтов</h2>
+  <p class="lead">Каждое обращение с сайта видно в кабинете: откуда пришёл человек и чем связался – формой, звонком или в мессенджере.</p></div>
+  <div class="adm">
+    <div class="card">
+      <span class="badge">сайт ведём больше года</span>
+      <h3 style="margin-top:12px">TEYES Sibir – за год</h3>
+      <div class="nums">
+        <div><div class="num">27 168</div><small>визитов</small></div>
+        <div><div class="num">2 344</div><small>целевых действия</small></div>
+        <div><div class="num">8,69%</div><small>конверсия в обращение</small></div>
+      </div>
+      <div class="shot" data-lb><img src="img/adm-teyes.webp" alt="Кабинет сайта TEYES Sibir: визиты и целевые действия за год" loading="lazy"></div>
+      <div class="cap">Формы – 1 340, звонки – 396, мессенджеры – 608</div>
+    </div>
+    <div class="card">
+      <span class="badge">сайту 2 месяца</span>
+      <h3 style="margin-top:12px">EV Service – за 2 месяца</h3>
+      <div class="nums">
+        <div><div class="num">2 058</div><small>визитов</small></div>
+        <div><div class="num">321</div><small>целевое действие</small></div>
+        <div><div class="num">16,52%</div><small>конверсия в обращение</small></div>
+      </div>
+      <div class="shot" data-lb><img src="img/adm-ev.webp" alt="Кабинет сайта EV Service: визиты и целевые действия за 2 месяца" loading="lazy"></div>
+      <div class="cap">Формы – 64, звонки – 157, мессенджеры – 100</div>
+    </div>
+  </div>
+  <div class="vyvod">Новый сайт EV Service уже за два месяца даёт обращение с каждого шестого визита. Так же собираем сайт для кузовного сервиса.</div>
+  <p class="note">Скриншоты из кабинетов сайтов TEYES Sibir и EV Service, 16.12.2026. Целевое действие – отправленная форма, звонок или переход в мессенджер.</p>
+</div></section>
+
+<section class="section" id="ceny"><div class="wrap">
+  <div class="head"><span class="tag">цены</span><h2>Два варианта – под рекламу сейчас или под бесплатные заявки из поиска</h2>
+  <p class="lead">Лендинг – чтобы быстро включить рекламу и карточку на картах. Сайт – чтобы сервис находили в Яндексе, Google и нейросетях без оплаты за каждый клик.</p></div>
+  <div class="tar">
+    <div class="card" id="landing">
+      <div class="k">Лендинг под трафик</div>
+      <h3>Одна страница под кузовной ремонт</h3>
+      <div class="price"><span class="num">14 900 ₽</span></div>
+      <p class="d">Чтобы включить Яндекс Директ или поставить сайт в карточку Яндекс Бизнеса – и получать заявки.</p>
+      <ul>
+        <li>Оффер на первом экране и кнопка связи в одно касание</li>
+        <li>Услуги кузовного ремонта и цены «от»</li>
+        <li>Работы до и после, отзывы, адрес и часы</li>
+        <li>Форма заявки, звонок, Telegram и Макс</li>
+        <li>Заявки приходят в Telegram</li>
+        <li>Яндекс Метрика с целями – видно, сколько заявок дала реклама</li>
+        <li>Удобно с телефона – оттуда приходит большинство клиентов</li>
+      </ul>
+      <div class="fit"><b>Подходит, если</b> есть бюджет на рекламу и заявки нужны сейчас. Без рекламы и карт одна страница почти не находится в поиске.</div>
+      <a class="btn line" href="https://t.me/Artem1Galimov">Хочу лендинг ›</a>
+    </div>
+    <div class="card big" id="sayt-cena">
+      <span class="badge">до 25 декабря</span>
+      <div class="k">Многостраничный сайт</div>
+      <h3>Сайт под рекламу, SEO и нейросети</h3>
+      <div class="price"><span class="num">50 000 ₽</span><s>100 000 ₽</s></div>
+      <p class="d">Работает и под рекламу, и на бесплатные заявки: сервис находят в поиске Яндекса и Google, а нейросети называют его в ответах.</p>
+      <ul>
+        <li>Отдельная страница под каждую услугу – покраска, бампер, вмятины, ремонт после ДТП</li>
+        <li>Структура по спросу вашего города – страницы под то, что реально ищут</li>
+        <li>Тексты и разметка для ответов Алисы, ChatGPT и AI-обзора Google</li>
+        <li>Работы до и после, цены «от», отзывы, адрес и часы</li>
+        <li>Форма, звонок, Telegram и Макс, заявки в Telegram</li>
+        <li>Кабинет: заявки и откуда они пришли</li>
+        <li>Быстрый сайт на коде, а не на конструкторе</li>
+      </ul>
+      <div class="akc">
+        <b>50 000 ₽ вместо 100 000 ₽ – до 25 декабря</b>
+        <p>Условие – единоразовая оплата 100% сразу.</p>
+        <div class="gift"><i>🎁</i><p><b>Бонус – настроим Яндекс Бизнес.</b> Карточка, услуги и цены, фото работ – и звонки с карт пойдут в сервис, пока сайт растёт в поиске.</p></div>
+        <div class="timer" id="timer" aria-live="polite">
+          <div class="lbl">До конца акции</div>
+          <div><b id="td">–</b><span>дней</span></div><div><b id="th">–</b><span>часов</span></div><div><b id="tm">–</b><span>минут</span></div>
+        </div>
+      </div>
+      <a class="btn" href="https://t.me/Artem1Galimov">Забрать сайт за 50 000 ₽ ›</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="head"><span class="tag">откуда заявки у кузовного сервиса</span><h2>Четыре канала – и какой из них закрывает лендинг, а какой сайт</h2></div>
+  <div class="ch">
+    <div class="card"><div class="n">01 · Яндекс Бизнес</div><h3>Звонки с карт</h3><p>Человек с помятым бампером ищет сервис рядом. Карточка с ценами, фото и сайтом приносит звонки от тех, кто уже готов ехать.</p><div class="w"><span class="on">лендинг</span><span class="on">сайт</span><span class="on">бонус по акции</span></div></div>
+    <div class="card"><div class="n">02 · Яндекс Директ</div><h3>Заявки сразу</h3><p>Реклама даёт заявки с первого дня, пока вы платите за клики. Нужна страница, которая превращает клик в звонок.</p><div class="w"><span class="on">лендинг</span><span class="on">сайт</span></div></div>
+    <div class="card"><div class="n">03 · Поиск Яндекса и Google</div><h3>Бесплатные заявки</h3><p>«Покраска бампера цена», «ремонт после ДТП» – по каждому запросу нужна своя страница. Их нет у лендинга, они есть у сайта.</p><div class="w"><span>лендинг</span><span class="on">сайт</span></div></div>
+    <div class="card"><div class="n">04 · Нейросети</div><h3>Рекомендация ИИ</h3><p>Всё чаще сервис спрашивают у Алисы или ChatGPT. Нейросеть называет 3–5 мест – кого назвала, тому и звонят.</p><div class="w"><span>лендинг</span><span class="on">сайт</span></div></div>
+  </div>
+</div></section>
+
+<section class="section" id="ii"><div class="wrap">
+  <div class="head"><span class="tag">AEO и GEO – видимость в нейросетях</span><h2>Нейросети называют наши сервисы первыми в городе</h2>
+  <p class="lead">Спрашивают не только поиск, но и Алису: «где отремонтировать бампер после ДТП недорого». Нейросеть собирает ответ с сайтов и называет несколько сервисов. Мы делаем сайты так, чтобы среди них были вы.</p></div>
+  <div class="aeo">
+    <div class="card"><h3>AEO – быть в ответе</h3><p>Алиса, Яндекс Нейро, быстрые ответы над выдачей. Страница даёт короткий точный ответ: что делаете, сколько стоит, где находитесь.</p></div>
+    <div class="card"><h3>GEO – быть в рекомендации</h3><p>ChatGPT, Gemini, Perplexity, AI-обзор Google. Нейросеть собирает ответ из нескольких сайтов и называет сервисы, которым доверяет.</p></div>
+    <div class="card dark"><h3>Что делаем на сайте</h3><p>Ответы на реальные вопросы владельцев машин, цены «от», адрес и часы, разметка, страницы под каждую услугу – всё это входит в сайт.</p></div>
+  </div>
+  <div class="ai">
+    <div class="card">
+      <span class="badge">1-е место в Новосибирске · сайт ведём больше года</span>
+      <h3>TEYES Sibir, Новосибирск</h3>
+      <div class="who2">наш сервис – мультимедиа, автозвук, сигнализации</div>
+      <div class="top1"><span class="num">61%</span><span class="mute">ответов нейросетей называют сервис – первый из 15, в 2,5 раза чаще второго</span></div>
+      <div class="bars" role="img" aria-label="Доля ответов нейросетей, в которых назван сервис, Новосибирск">
+        <div class="cap2">Доля ответов, где назван сервис – первые пять</div>
+        <div class="row we"><span>TEYES Sibir</span><div class="track"><div class="bar" style="width:93.8%"></div></div><b>61%</b></div>
+        <div class="row"><span>2-й сервис</span><div class="track"><div class="bar" style="width:36.6%"></div></div><b>23,8%</b></div>
+        <div class="row"><span>3-й сервис</span><div class="track"><div class="bar" style="width:17.2%"></div></div><b>11,2%</b></div>
+        <div class="row"><span>4-й сервис</span><div class="track"><div class="bar" style="width:14.9%"></div></div><b>9,7%</b></div>
+        <div class="row"><span>5-й сервис</span><div class="track"><div class="bar" style="width:12.6%"></div></div><b>8,2%</b></div>
+      </div>
+      <div class="ns"><span>DeepSeek <b>81%</b></span><span>Perplexity <b>74%</b></span><span>ChatGPT <b>69%</b></span><span>Gemini <b>68%</b></span><span>Алиса <b>63%</b></span></div>
+      <p class="note">191 вопрос покупателей ×&nbsp;11&nbsp;нейросетей, 2&nbsp;101&nbsp;ответ. В списках сервисов стоит в среднем на 2-м месте – выше всех в городе.</p>
+    </div>
+    <div class="card">
+      <span class="badge">1-е место в Новосибирске · сайту 2 месяца</span>
+      <h3>EV Service, Новосибирск</h3>
+      <div class="who2">наш сервис – ремонт и обслуживание китайских авто</div>
+      <div class="top1"><span class="num">50,8%</span><span class="mute">ответов нейросетей называют сервис – первый из 15, почти в 5 раз чаще второго</span></div>
+      <div class="bars" role="img" aria-label="Доля ответов нейросетей, в которых назван сервис, Новосибирск">
+        <div class="cap2">Доля ответов, где назван сервис – первые пять</div>
+        <div class="row we"><span>EV Service</span><div class="track"><div class="bar" style="width:78.2%"></div></div><b>50,8%</b></div>
+        <div class="row"><span>2-й сервис</span><div class="track"><div class="bar" style="width:15.8%"></div></div><b>10,3%</b></div>
+        <div class="row"><span>3-й сервис</span><div class="track"><div class="bar" style="width:15.7%"></div></div><b>10,2%</b></div>
+        <div class="row"><span>4-й сервис</span><div class="track"><div class="bar" style="width:12.6%"></div></div><b>8,2%</b></div>
+        <div class="row"><span>5-й сервис</span><div class="track"><div class="bar" style="width:10.2%"></div></div><b>6,6%</b></div>
+      </div>
+      <div class="ns"><span>Perplexity <b>68%</b></span><span>ChatGPT <b>64%</b></span><span>Gemini <b>63%</b></span><span>AI-обзор Google <b>61%</b></span><span>Алиса <b>43%</b></span></div>
+      <p class="note">180 вопросов владельцев ×&nbsp;11&nbsp;нейросетей, 1&nbsp;980&nbsp;ответов. Сайт запущен в октябре 2026 – на первое место ушло два месяца.</p>
+    </div>
+    <div class="card">
+      <span class="badge">1-е место в Минске</span>
+      <h3>Evolution Car Service, Минск</h3>
+      <div class="who2">сайт сделали и ведём для сервиса в Беларуси</div>
+      <div class="top1"><span class="num">42,1%</span><span class="mute">ответов нейросетей называют сервис – первый из 18 сервисов города</span></div>
+      <div class="bars" role="img" aria-label="Доля ответов нейросетей, в которых назван сервис, Минск">
+        <div class="cap2">Доля ответов, где назван сервис – первые пять</div>
+        <div class="row we"><span>Evolution</span><div class="track"><div class="bar" style="width:64.8%"></div></div><b>42,1%</b></div>
+        <div class="row"><span>2-й сервис</span><div class="track"><div class="bar" style="width:48.9%"></div></div><b>31,8%</b></div>
+        <div class="row"><span>3-й сервис</span><div class="track"><div class="bar" style="width:46.0%"></div></div><b>29,9%</b></div>
+        <div class="row"><span>4-й сервис</span><div class="track"><div class="bar" style="width:42.9%"></div></div><b>27,9%</b></div>
+        <div class="row"><span>5-й сервис</span><div class="track"><div class="bar" style="width:39.4%"></div></div><b>25,6%</b></div>
+      </div>
+      <div class="ns"><span>ChatGPT <b>75%</b></span><span>Perplexity <b>69,5%</b></span><span>Gemini <b>68%</b></span><span>AI-обзор Google <b>68%</b></span><span>Алиса <b>45%</b></span></div>
+      <p class="note">200 вопросов владельцев ×&nbsp;10&nbsp;нейросетей, 2&nbsp;020&nbsp;ответов. В списках сервисов стоит в среднем на 2-м месте – выше всех в городе.</p>
+    </div>
+  </div>
+  <div class="vyvod">Три сервиса в двух странах – и везде первое место в ответах нейросетей. Сайт кузовного сервиса собираем по тем же правилам.</div>
+  <p class="note">Источник – замер сервисом AI Semantica: Минск&nbsp;07–08.12.2026, Новосибирск&nbsp;10.12.2026. Одинаковые вопросы задаются каждой нейросети, считается доля ответов, где назван сервис. Названия остальных сервисов скрыты.</p>
+</div></section>
+
+<section class="section" id="sayt"><div class="wrap">
+  <div class="head"><span class="tag">что будет на сайте</span><h2>Сайт кузовного сервиса – страница под каждый вопрос клиента</h2>
+  <p class="lead">Человек ищет не «автосервис», а свою беду: «покрасить бампер цена», «убрать вмятину без покраски». На каждый такой запрос – своя страница с ценой «от», фото и кнопкой связи.</p></div>
+  <div class="map">
+    <div class="card"><h3>Услуги</h3><p>Отдельная страница на каждую работу – так её находит поиск и цитирует нейросеть.</p>
+      <div class="chips"><span>Покраска авто</span><span>Локальный ремонт</span><span>Ремонт бампера</span><span>Удаление вмятин без покраски</span><span>Ремонт после ДТП</span><span>Геометрия кузова</span><span>Пороги и арки</span><span>Полировка</span><span>Антикор</span></div></div>
+    <div class="card"><h3>Цены и доверие</h3><p>То, что смотрят перед звонком: сколько стоит, кто делает, как выглядит результат.</p>
+      <div class="chips"><span>Цены «от»</span><span>Работы до и после</span><span>Отзывы</span><span>Гарантия</span><span>Ремонт по ОСАГО и КАСКО</span><span>Адрес и часы</span></div></div>
+    <div class="card"><h3>Ответы на вопросы</h3><p>Статьи под реальные вопросы владельцев – их цитируют Алиса и ChatGPT.</p>
+      <div class="chips"><span>Сколько стоит покрасить бампер</span><span>Можно ли убрать вмятину без покраски</span><span>Ремонт по ОСАГО: как это работает</span><span>Сколько сохнет краска</span></div></div>
+  </div>
+  <div class="duo">
+    <div><div class="shot" data-lb><img src="img/sait-ev-sibir.webp" alt="Сайт EV Service" loading="lazy"></div><div class="cap">Сайт EV Service – запущен в октябре 2026, уже первый в городе в нейросетях</div></div>
+    <div><div class="shot" data-lb><img src="img/sait-evo-minsk.webp" alt="Сайт Evolution Car Service" loading="lazy"></div><div class="cap">Сайт Evolution Car Service, Минск – страницы моделей, услуг и блог</div></div>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="head"><span class="tag">сравнение</span><h2>Лендинг или сайт – что выбрать</h2></div>
+  <div class="tw"><table>
+    <tr><th></th><th>Лендинг</th><th>Сайт</th></tr>
+    <tr><td>Под рекламу в Яндекс Директе</td><td class="y">✓</td><td class="y">✓</td></tr>
+    <tr><td>Сайт для карточки в Яндекс Бизнесе</td><td class="y">✓</td><td class="y">✓</td></tr>
+    <tr><td>Заявки в Telegram, Метрика с целями</td><td class="y">✓</td><td class="y">✓</td></tr>
+    <tr><td>Страница под каждую услугу</td><td class="no">–</td><td class="y">✓</td></tr>
+    <tr><td>Бесплатные заявки из поиска Яндекса и Google</td><td class="no">–</td><td class="y">✓</td></tr>
+    <tr><td>Сервис называют нейросети</td><td class="no">–</td><td class="y">✓</td></tr>
+    <tr><td>Кабинет: заявки и откуда они пришли</td><td class="no">–</td><td class="y">✓</td></tr>
+    <tr><td>Настройка Яндекс Бизнеса</td><td class="no">–</td><td class="y">в подарок до 25.12</td></tr>
+    <tr class="sum"><td>Цена</td><td>14 900 ₽</td><td>50 000 ₽ <span class="mute" style="font-weight:400">вместо 100 000 до 25.12</span></td></tr>
+  </table></div>
+  <div class="vyvod">Если заявки нужны завтра и есть бюджет на рекламу – лендинг. Если хотите, чтобы клиенты приходили без оплаты за каждый клик – сайт.</div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="head"><span class="tag">как работаем</span><h2>От созвона до первых заявок</h2></div>
+  <div class="wide"><img src="img/paint.webp" alt="Маляр красит бампер в покрасочной камере" loading="lazy"></div>
+  <div class="cikl">
+    <div class="card"><div class="st">1</div><h3>Созвон 30 минут</h3><p>Разбираем ваш сервис, город и услуги, выбираем лендинг или сайт.</p></div>
+    <div class="card"><div class="st">2</div><h3>Структура и тексты</h3><p>Страницы и тексты под спрос вашего города. Вы присылаете фото работ и цены.</p></div>
+    <div class="card"><div class="st">3</div><h3>Сайт и запуск</h3><p>Собираем, подключаем заявки в Telegram и Метрику, проверяем с телефона.</p></div>
+    <div class="card"><div class="st">4</div><h3>Заявки</h3><p>Ставим сайт в рекламу или карточку Яндекс Бизнеса – и видим каждое обращение.</p></div>
+  </div>
+</div></section>
+
+<section class="section" id="voprosy"><div class="wrap">
+  <div class="head"><span class="tag">вопросы</span><h2>Частые вопросы</h2></div>
+  <div class="faq">
+    <details><summary>Чем лендинг отличается от сайта?</summary><p>Лендинг – одна страница: на неё ведут рекламу или ссылку из карточки на картах. Сайт – много страниц, по одной на каждую услугу. Поэтому сайт находят в поиске и называют нейросети, а лендинг без рекламы почти не находится.</p></details>
+    <details><summary>Какие условия у акции на сайт?</summary><p>Сайт за 50 000 ₽ вместо 100 000 ₽ – при единоразовой оплате 100% до 25 декабря. Бонусом настраиваем карточку в Яндекс Бизнесе: услуги, цены, фото работ – чтобы звонки с карт шли в сервис.</p></details>
+    <details><summary>Что нужно от нас?</summary><p>Фото работ и сервиса, список услуг с ценами «от», адрес и часы работы, доступ к карточке в Яндекс Бизнесе. Тексты пишем сами.</p></details>
+    <details><summary>Куда приходят заявки?</summary><p>В Telegram – сразу, с указанием, откуда пришёл человек. На сайте дополнительно есть кабинет, где видны все обращения и их источники.</p></details>
+    <details><summary>Нужна ли реклама для сайта?</summary><p>Нет, сайт растёт в поиске и нейросетях сам – так работают сайты TEYES Sibir и EV Service. Реклама ускоряет первые заявки: её можно включить сразу или позже, с командой Target Factory.</p></details>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="cta">
+    <div>
+      <h2>Обсудим ваш кузовной сервис за 30 минут</h2>
+      <p>Покажу, как устроены наши сайты и кабинеты, и скажу, что подойдёт вам – лендинг или сайт.</p>
+      <div class="btns">
+        <a class="btn white" href="https://t.me/Artem1Galimov">Написать в Telegram ›</a>
+        <a class="btn ghost" href="https://max.ru/u/f9LHodD0cOKS6C3PPXRh8eHyRKrJiSTUcpsOsnbQDl6Cp3LSE-Xu-dNig7c">Макс</a>
+        <a class="btn ghost" href="tel:+79537777891">+7 953 777-78-91</a>
+      </div>
+    </div>
+    <ol>
+      <li>Расскажите, где сервис и какие работы делаете</li>
+      <li>Покажу цифры и кабинеты наших сайтов</li>
+      <li>Выберем: лендинг за 14 900 ₽ или сайт</li>
+      <li>До 25 декабря – сайт за 50 000 ₽ и Яндекс Бизнес в подарок</li>
+    </ol>
+  </div>
+</div></section>
+</main>
+<footer class="wrap"><div class="card">
+  <span>Студия Deford · Артём Галимов · партнёр Target Factory</span>
+  <span><a href="tel:+79537777891">+7 953 777-78-91</a> · <a href="https://t.me/Artem1Galimov">Telegram</a></span>
+</div></footer>
+
+<nav class="mob" aria-label="Связаться">
+  <a href="tel:+79537777891">Позвонить</a>
+  <a href="https://max.ru/u/f9LHodD0cOKS6C3PPXRh8eHyRKrJiSTUcpsOsnbQDl6Cp3LSE-Xu-dNig7c">Макс</a>
+  <a class="m" href="https://t.me/Artem1Galimov">Telegram</a>
+</nav>
+
+<div id="lb"><button aria-label="Закрыть">×</button><img alt=""></div>
+<script>
+(function(){
+  var d=document.documentElement,b=document.getElementById('tema');
+  b.onclick=function(){var t=d.getAttribute('data-theme')==='dark'?'light':'dark';d.setAttribute('data-theme',t);try{localStorage.setItem('tema',t)}catch(e){}};
+  var lb=document.getElementById('lb'),li=lb.querySelector('img');
+  document.querySelectorAll('[data-lb] img').forEach(function(i){i.onclick=function(){li.src=i.src;lb.style.display='flex'}});
+  lb.onclick=function(e){if(e.target!==li)lb.style.display='none'};
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.style.display='none'});
+  // шапка прячется при прокрутке вниз
+  var top=document.getElementById('top'),y0=0;
+  addEventListener('scroll',function(){var y=scrollY;top.classList.toggle('hide',y>y0&&y>200);y0=y},{passive:true});
+  // таймер акции: до 25.12.2026 23:59 по Новосибирску
+  var end=new Date('2026-12-25T23:59:59+07:00').getTime(),T=document.getElementById('timer');
+  function tick(){var s=Math.floor((end-Date.now())/1000);
+    if(s<=0){T.innerHTML='<div class="lbl">Акция завершена – актуальную цену уточните в Telegram</div>';return}
+    document.getElementById('td').textContent=Math.floor(s/86400);
+    document.getElementById('th').textContent=Math.floor(s%86400/3600);
+    document.getElementById('tm').textContent=Math.floor(s%3600/60);
+    setTimeout(tick,30000)}
+  tick();
+})();
+</script>
+</body>
+</html>
