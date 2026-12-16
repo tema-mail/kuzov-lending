@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap&subset=cyrillic" rel="stylesheet">
-<script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light')})();</script>
+<script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}if(t!=='dark'&&t!=='light')t=matchMedia('(max-width:799px)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t)})();</script>
 <style>
 :root{
   --bg:#eceef2;--card:#fff;--ink:#1e1e1e;--mute:rgba(40,40,40,.62);--line:rgba(40,40,40,.12);
