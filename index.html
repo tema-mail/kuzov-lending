@@ -126,6 +126,60 @@ small,.note{font-size:13px;color:var(--mute)}
 .shot img{width:100%}
 .cap{font-size:13px;color:var(--mute);margin-top:10px}
 
+/* потери */
+.loss{background:var(--dark);color:#fff;border-radius:var(--r);padding:clamp(24px,3.4vw,52px);overflow:hidden;position:relative}
+.loss:before{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(252,133,53,.28),transparent 70%)}
+.loss>*{position:relative}
+.loss .tag{border-color:rgba(255,255,255,.2);color:rgba(255,255,255,.65)}
+.loss h2{color:#fff;max-width:980px}
+.loss h2 b{font-weight:400;color:var(--or)}
+.loss .lead{color:rgba(255,255,255,.72)}
+.goroda{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.goroda button{background:rgba(255,255,255,.07);color:rgba(255,255,255,.8);border:1px solid rgba(255,255,255,.12);border-radius:30px;padding:9px 15px;font:400 14px/1 'Inter',sans-serif;cursor:pointer;transition:all .25s}
+.goroda button:hover{border-color:rgba(252,133,53,.6)}
+.goroda button.on{background:var(--or);border-color:var(--or);color:#fff}
+.math{display:grid;gap:10px;grid-template-columns:1fr;margin-top:18px}
+@media(min-width:900px){.math{grid-template-columns:1fr auto 1fr auto 1fr auto 1.25fr;align-items:stretch}}
+.math .m{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:20px 22px}
+.math .m .num{font-size:clamp(30px,3.2vw,44px)}
+.math .m small{display:block;margin-top:8px;color:rgba(255,255,255,.62)}
+.math .op{display:flex;align-items:center;justify-content:center;font-size:26px;color:rgba(255,255,255,.4)}
+.math .itog{background:var(--or);border-color:var(--or)}
+.math .itog .num{color:#fff}
+.math .itog small{color:rgba(255,255,255,.9)}
+.math input{width:100%;background:transparent;border:0;border-bottom:1px dashed rgba(252,133,53,.7);color:var(--or);font:400 clamp(30px,3.2vw,44px)/1 'Inter',sans-serif;letter-spacing:-.04em;padding:0 0 2px;outline:0}
+.math input::-webkit-outer-spin-button,.math input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.math input{-moz-appearance:textfield}
+.dva{display:grid;gap:10px;grid-template-columns:1fr;margin-top:10px}
+@media(min-width:900px){.dva{grid-template-columns:1fr 1fr}}
+.dva .m{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:22px 24px}
+.dva h3{color:#fff;font-size:clamp(20px,1.8vw,24px)}
+.dva p{color:rgba(255,255,255,.72);font-size:15px;margin-top:10px}
+.dva .red{border-color:rgba(252,133,53,.5);background:rgba(252,133,53,.1)}
+.dva .num{font-size:clamp(28px,3vw,38px)}
+.loss .vyv{margin-top:22px;display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between;border-top:1px solid rgba(255,255,255,.12);padding-top:22px}
+.loss .vyv p{font-size:clamp(17px,1.6vw,21px);max-width:760px;letter-spacing:-.01em}
+.loss .note{color:rgba(255,255,255,.5)}
+
+/* боли */
+.boli{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:800px){.boli{grid-template-columns:1fr 1fr}}
+@media(min-width:1200px){.boli{grid-template-columns:repeat(4,1fr)}}
+.boli .card{display:flex;flex-direction:column}
+.boli .q2{font-size:15px;color:var(--mute);font-style:italic;margin-top:auto;padding-top:16px;border-top:1px solid var(--line)}
+.boli h3{margin:22px 0 10px}
+.boli p{color:var(--mute);font-size:15px;margin-bottom:16px}
+.boli .ic{width:42px;height:42px;border-radius:50%;background:var(--or-soft);color:var(--or);display:flex;align-items:center;justify-content:center;font-size:19px}
+.razd{display:grid;gap:12px;grid-template-columns:1fr;margin-top:12px}
+@media(min-width:900px){.razd{grid-template-columns:1fr 1fr}}
+.razd .card .k{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--or);margin-bottom:14px}
+.razd ul{list-style:none;display:grid;gap:10px;margin-top:18px}
+.razd li{padding-left:22px;position:relative;color:var(--mute)}
+.razd li:before{content:"";position:absolute;left:0;top:.62em;width:10px;height:2px;background:var(--or)}
+.razd .dark{background:var(--dark);color:#fff}
+.razd .dark h3{color:#fff}
+.razd .dark li{color:rgba(255,255,255,.75)}
+
 /* тарифы */
 .tar{display:grid;gap:12px;grid-template-columns:1fr}
 @media(min-width:1000px){.tar{grid-template-columns:1fr 1.15fr}}
@@ -273,7 +327,7 @@ footer a{color:var(--mute)}
 <header class="top" id="top"><div class="bar">
   <a class="logo" href="#"><b>deford<i>.</i></b><span>Артём Галимов · сайты для кузовных сервисов</span></a>
   <nav class="nav">
-    <a href="#kto">Кто делает</a><a href="#cifry">Цифры</a><a href="#ceny">Цены</a><a href="#ii">Нейросети</a><a href="#sayt">Что на сайте</a><a href="#voprosy">Вопросы</a>
+    <a href="#poteri">Потери</a><a href="#kto">Кто делает</a><a href="#cifry">Цифры</a><a href="#ceny">Цены</a><a href="#ii">Нейросети</a><a href="#sayt">Что на сайте</a><a href="#voprosy">Вопросы</a>
   </nav>
   <div class="r">
     <a class="btn" href="https://t.me/Artem1Galimov">Написать</a>
@@ -300,6 +354,36 @@ footer a{color:var(--mute)}
 </section>
 
 <main>
+<section class="section" id="poteri"><div class="wrap">
+  <div class="loss">
+    <span class="tag">сколько вы теряете</span>
+    <h2>Каждый день без сайта и рекламы вы <b>отдаёте клиентов конкурентам</b></h2>
+    <p class="lead">Люди с помятым крылом не ждут, пока вы появитесь в интернете. Они ищут прямо сейчас – и едут к тому, кого нашли первым.</p>
+    <div class="goroda" id="goroda" role="group" aria-label="Город">
+      <button data-v="5000" class="on">Средний город-миллионник</button>
+      <button data-v="6995">Новосибирск</button><button data-v="7970">Екатеринбург</button><button data-v="5851">Краснодар</button><button data-v="4473">Самара</button><button data-v="4399">Казань</button><button data-v="4344">Челябинск</button><button data-v="4273">Красноярск</button><button data-v="4247">Уфа</button><button data-v="3783">Омск</button><button data-v="3427">Пермь</button>
+    </div>
+    <div class="math">
+      <div class="m"><div class="num" id="lSpros">5 000</div><small>раз в месяц ищут кузовной ремонт в городе – только в Яндексе</small></div>
+      <div class="op">×</div>
+      <div class="m"><div class="num">1%</div><small>станут вашими клиентами – это очень скромно</small></div>
+      <div class="op">×</div>
+      <div class="m"><label for="lChek" style="display:block"><input id="lChek" type="number" inputmode="numeric" min="1000" step="1000" value="30000" aria-label="Средний чек, ₽"></label><small>₽ – средний чек: рихтовка и покраска одной детали. Поменяйте на свой</small></div>
+      <div class="op">=</div>
+      <div class="m itog"><div class="num" id="lItog">1 500 000 ₽</div><small><span id="lKl">50</span> клиентов в месяц, которые сейчас уезжают к соседу</small></div>
+    </div>
+    <div class="dva">
+      <div class="m red"><div class="num" id="lDen">50 000 ₽</div><h3 style="margin-top:8px">столько вы недополучаете каждый день</h3><p>Не «потом заработаем», а прямо сегодня. Эти деньги не пропадают – их забирает конкурент, у которого есть сайт и реклама. Каждый месяц он растёт на ваших клиентах.</p></div>
+      <div class="m"><div class="num" id="lOkup">2 клиента</div><h3 style="margin-top:8px">и полноценный сайт окупился</h3><p>Сайт по акции за 50 000 ₽ – это <span id="lOk50">2</span> клиента, даже по полной цене – <span id="lOk100">4</span>. Дальше сайт не стоит ничего, а клиенты продолжают приходить каждый месяц.</p></div>
+    </div>
+    <div class="vyv">
+      <p>«У нас и так нормально» – самая дорогая фраза в бизнесе. Вкладывайте в свой сервис, а не смотрите, как растут конкуренты.</p>
+      <a class="btn" href="#ceny">Перестать отдавать клиентов ›</a>
+    </div>
+    <p class="note">Спрос – Яндекс Вордстат, ноябрь 2026, через XMLRiver: «кузовной ремонт», «покраска авто», «покраска автомобиля», «покраска машины», «ремонт бампера», «покраска бампера», «удаление вмятин», «ремонт после ДТП» по каждому городу. Google и редкие запросы не считали – реальный спрос выше. Запросы могут частично пересекаться, это оценка порядка, а не точное число людей.</p>
+  </div>
+</div></section>
+
 <section class="section" id="kto"><div class="wrap">
   <div class="head"><span class="tag">кто делает</span><h2>Сайты, которые сначала проверены на своём автосервисе</h2></div>
   <div class="who">
@@ -366,6 +450,38 @@ footer a{color:var(--mute)}
   </div>
   <div class="vyvod">Новый сайт EV Service уже за два месяца даёт обращение с каждого шестого визита. Так же собираем сайт для кузовного сервиса.</div>
   <p class="note">Скриншоты из кабинетов сайтов TEYES Sibir и EV Service, 16.12.2026. Целевое действие – отправленная форма, звонок или переход в мессенджер.</p>
+</div></section>
+
+<section class="section" id="boli"><div class="wrap">
+  <div class="head"><span class="tag">знакомо?</span><h2>Вы делаете лучше конкурентов – а клиенты всё равно едут к ним</h2>
+  <p class="lead">Не потому, что они лучше красят. Их просто видно в интернете, а вас – нет.</p></div>
+  <div class="boli">
+    <div class="card"><div class="ic">⏱</div><h3>На рекламу нет времени</h3><p>Весь день в цеху: приёмка, запчасти, страховые, мастера. Разбираться в Директе и сайтах некогда – и так годами.</p><div class="q2">«Займусь рекламой после сезона»</div></div>
+    <div class="card"><div class="ic">★</div><h3>Качество есть, клиентов мало</h3><p>Вы красите ровнее и в цвет, а клиенты едут к тем, у кого красивый сайт и карточка с отзывами на картах.</p><div class="q2">«У нас же лучше, почему к ним?»</div></div>
+    <div class="card"><div class="ic">↓</div><h3>Кто-то демпингует</h3><p>Сосед ставит цену ниже, чем у вас себестоимость, и забирает тех, кто выбирает только по цене.</p><div class="q2">«Ну не работать же в ноль»</div></div>
+    <div class="card"><div class="ic">▶</div><h3>Соцсети и видео – не до них</h3><p>Снимать ролики, вести группу, отвечать на комментарии – это вторая работа, на которую нет ни часа.</p><div class="q2">«Надо бы снимать, но когда?»</div></div>
+  </div>
+  <div class="razd">
+    <div class="card">
+      <div class="k">Ваша работа</div>
+      <h3>Вы занимаетесь кузовом – как профессионалы</h3>
+      <ul>
+        <li>Чините и красите без потери качества – не отвлекаетесь на рекламу</li>
+        <li>Принимаете звонки и заявки, которые уже пришли</li>
+        <li>Присылаете фото работ – остальное делаем мы</li>
+      </ul>
+    </div>
+    <div class="card dark">
+      <div class="k">Наша работа</div>
+      <h3>Мы забираем рекламу – как профессионалы в ней</h3>
+      <ul>
+        <li>Сайт с работами до и после, отзывами и гарантией – клиент выбирает качество, а не самую низкую цену</li>
+        <li>Поиск Яндекса и Google, нейросети, карточка в Яндекс Бизнесе</li>
+        <li>Реклама в Директе – когда нужна, с командой Target Factory</li>
+      </ul>
+    </div>
+  </div>
+  <div class="vyvod">Сайт и реклама – единственное решение, которое работает, пока вы в цеху. Не нужно снимать ролики и вести соцсети: клиент сам находит вас в поиске, на картах и в ответах нейросетей.</div>
 </div></section>
 
 <section class="section" id="ceny"><div class="wrap">
@@ -589,6 +705,19 @@ footer a{color:var(--mute)}
   // шапка прячется при прокрутке вниз
   var top=document.getElementById('top'),y0=0;
   addEventListener('scroll',function(){var y=scrollY;top.classList.toggle('hide',y>y0&&y>200);y0=y},{passive:true});
+  // калькулятор потерь
+  var gs=document.getElementById('goroda'),ch=document.getElementById('lChek'),sp=5000;
+  function f(n){return Math.round(n).toLocaleString('ru-RU').replace(/ /g,' ')}
+  function calc(){var c=Math.max(1000,+ch.value||30000),kl=Math.round(sp*0.01),it=kl*c;
+    document.getElementById('lSpros').textContent=f(sp);
+    document.getElementById('lKl').textContent=kl;
+    document.getElementById('lItog').textContent=f(it)+' ₽';
+    document.getElementById('lDen').textContent=f(it/30)+' ₽';
+    var a=Math.ceil(50000/c),b=Math.ceil(100000/c);
+    document.getElementById('lOk50').textContent=a;document.getElementById('lOk100').textContent=b;
+    document.getElementById('lOkup').textContent=a+' '+(a%10===1&&a%100!==11?'клиент':(a%10>=2&&a%10<=4&&(a%100<10||a%100>=20)?'клиента':'клиентов'))}
+  gs.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;gs.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});sp=+b.dataset.v;calc()});
+  ch.addEventListener('input',calc);calc();
   // таймер акции: до 25.12.2026 23:59 по Новосибирску
   var end=new Date('2026-12-25T23:59:59+07:00').getTime(),T=document.getElementById('timer');
   function tick(){var s=Math.floor((end-Date.now())/1000);
