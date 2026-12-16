@@ -147,7 +147,7 @@ small,.note{font-size:13px;color:var(--mute)}
 .math .itog{background:var(--or);border-color:var(--or)}
 .math .itog .num{color:#fff}
 .math .itog small{color:rgba(255,255,255,.9)}
-.math input{width:100%;background:transparent;border:0;border-bottom:1px dashed rgba(252,133,53,.7);color:var(--or);font:400 clamp(30px,3.2vw,44px)/1 'Inter',sans-serif;letter-spacing:-.04em;padding:0 0 2px;outline:0}
+.math input{width:100%;background:transparent;border:0;border-bottom:1px dashed rgba(252,133,53,.7);color:var(--or);font:400 clamp(30px,3.2vw,44px)/1 'Inter',sans-serif;letter-spacing:-.04em;line-height:1;padding:0 0 2px;margin-top:-3px;outline:0}
 .math input::-webkit-outer-spin-button,.math input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 .math input{-moz-appearance:textfield}
 .dva{display:grid;gap:10px;grid-template-columns:1fr;margin-top:10px}
@@ -368,7 +368,7 @@ footer a{color:var(--mute)}
       <div class="op">×</div>
       <div class="m"><div class="num">1%</div><small>станут вашими клиентами – это очень скромно</small></div>
       <div class="op">×</div>
-      <div class="m"><label for="lChek" style="display:block"><input id="lChek" type="number" inputmode="numeric" min="1000" step="1000" value="30000" aria-label="Средний чек, ₽"></label><small>₽ – средний чек: рихтовка и покраска одной детали. Поменяйте на свой</small></div>
+      <div class="m"><label for="lChek" style="display:block"><input id="lChek" type="text" inputmode="numeric" value="30 000" aria-label="Средний чек, ₽"></label><small>₽ – средний чек: рихтовка и покраска одной детали. Поменяйте на свой</small></div>
       <div class="op">=</div>
       <div class="m itog"><div class="num" id="lItog">1 500 000 ₽</div><small><span id="lKl">50</span> клиентов в месяц, которые сейчас уезжают к соседу</small></div>
     </div>
@@ -708,7 +708,7 @@ footer a{color:var(--mute)}
   // калькулятор потерь
   var gs=document.getElementById('goroda'),ch=document.getElementById('lChek'),sp=5000;
   function f(n){return Math.round(n).toLocaleString('ru-RU').replace(/ /g,' ')}
-  function calc(){var c=Math.max(1000,+ch.value||30000),kl=Math.round(sp*0.01),it=kl*c;
+  function calc(){var c=Math.max(1000,+ch.value.replace(/\D/g,'')||30000),kl=Math.round(sp*0.01),it=kl*c;
     document.getElementById('lSpros').textContent=f(sp);
     document.getElementById('lKl').textContent=kl;
     document.getElementById('lItog').textContent=f(it)+' ₽';
@@ -717,7 +717,7 @@ footer a{color:var(--mute)}
     document.getElementById('lOk50').textContent=a;document.getElementById('lOk100').textContent=b;
     document.getElementById('lOkup').textContent=a+' '+(a%10===1&&a%100!==11?'клиент':(a%10>=2&&a%10<=4&&(a%100<10||a%100>=20)?'клиента':'клиентов'))}
   gs.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;gs.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});sp=+b.dataset.v;calc()});
-  ch.addEventListener('input',calc);calc();
+  ch.addEventListener('input',calc);ch.addEventListener('blur',function(){var v=+ch.value.replace(/\D/g,'');ch.value=f(v>=1000?v:30000);calc()});calc();
   // таймер акции: до 25.12.2026 23:59 по Новосибирску
   var end=new Date('2026-12-25T23:59:59+07:00').getTime(),T=document.getElementById('timer');
   function tick(){var s=Math.floor((end-Date.now())/1000);
